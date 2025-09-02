@@ -1,0 +1,1550 @@
+{
+  "1365404135121490033": [
+    {
+      "id": "1753162201425",
+      "action": "roleRemove",
+      "title": "Role Removed",
+      "description": "User: EModBot#1761, Role: Bot",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:30:01.425Z"
+    },
+    {
+      "id": "1753163124038",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: EModBot",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.038Z"
+    },
+    {
+      "id": "1753163124039",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Hype",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.039Z"
+    },
+    {
+      "id": "1753163124039",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: YAGPDB.xyz",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.039Z"
+    },
+    {
+      "id": "1753163124039",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Neutrons-Guild",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.039Z"
+    },
+    {
+      "id": "1753163124039",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Daxters-Guild",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.039Z"
+    },
+    {
+      "id": "1753163124040",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Black-Shadow-Guild",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.040Z"
+    },
+    {
+      "id": "1753163124040",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Magic-Guild",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.040Z"
+    },
+    {
+      "id": "1753163124041",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Staff",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.041Z"
+    },
+    {
+      "id": "1753163124041",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: AF matchmaking",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.041Z"
+    },
+    {
+      "id": "1753163124042",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: NA/SA matchmaking",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.042Z"
+    },
+    {
+      "id": "1753163124042",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: as matchmaking",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.042Z"
+    },
+    {
+      "id": "1753163124043",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: eu matchmaking",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.043Z"
+    },
+    {
+      "id": "1753163124043",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Muted",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.043Z"
+    },
+    {
+      "id": "1753163124043",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: GiveawayBot",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.043Z"
+    },
+    {
+      "id": "1753163124044",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LunaBot 🌙",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.044Z"
+    },
+    {
+      "id": "1753163124044",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Spam Bots L",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.044Z"
+    },
+    {
+      "id": "1753163124044",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: carl-bot",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.044Z"
+    },
+    {
+      "id": "1753163124044",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Translator Bot",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.044Z"
+    },
+    {
+      "id": "1753163124045",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MEE6",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.045Z"
+    },
+    {
+      "id": "1753163124045",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: new role",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.045Z"
+    },
+    {
+      "id": "1753163124047",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Arcane",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.047Z"
+    },
+    {
+      "id": "1753163124047",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Tickety",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.047Z"
+    },
+    {
+      "id": "1753163124047",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Unverified",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.047Z"
+    },
+    {
+      "id": "1753163124048",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Invite Tracker",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.048Z"
+    },
+    {
+      "id": "1753163124048",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Security",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.048Z"
+    },
+    {
+      "id": "1753163124048",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: afk-guy",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.048Z"
+    },
+    {
+      "id": "1753163124048",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Bot",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.048Z"
+    },
+    {
+      "id": "1753163124048",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Member",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.048Z"
+    },
+    {
+      "id": "1753163124049",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Steves",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.049Z"
+    },
+    {
+      "id": "1753163124054",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Smart",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.054Z"
+    },
+    {
+      "id": "1753163124054",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: THE DRAGON WARRIOR",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.054Z"
+    },
+    {
+      "id": "1753163124054",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT5 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.054Z"
+    },
+    {
+      "id": "1753163124054",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT5 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.054Z"
+    },
+    {
+      "id": "1753163124055",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT5 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.055Z"
+    },
+    {
+      "id": "1753163124055",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT5 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.055Z"
+    },
+    {
+      "id": "1753163124055",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT5 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.055Z"
+    },
+    {
+      "id": "1753163124055",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT5 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.055Z"
+    },
+    {
+      "id": "1753163124055",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT4 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.055Z"
+    },
+    {
+      "id": "1753163124055",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT4 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.055Z"
+    },
+    {
+      "id": "1753163124056",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT4 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.056Z"
+    },
+    {
+      "id": "1753163124056",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT4 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.056Z"
+    },
+    {
+      "id": "1753163124056",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT4 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.056Z"
+    },
+    {
+      "id": "1753163124056",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT4 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.056Z"
+    },
+    {
+      "id": "1753163124056",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT3 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.056Z"
+    },
+    {
+      "id": "1753163124057",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT3 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.057Z"
+    },
+    {
+      "id": "1753163124057",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT3 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.057Z"
+    },
+    {
+      "id": "1753163124057",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT3 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.057Z"
+    },
+    {
+      "id": "1753163124058",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT3 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.058Z"
+    },
+    {
+      "id": "1753163124058",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT3 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.058Z"
+    },
+    {
+      "id": "1753163124058",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Hacker",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.058Z"
+    },
+    {
+      "id": "1753163124059",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: PsYc0pAth",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.059Z"
+    },
+    {
+      "id": "1753163124059",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: BlackListedV2",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.059Z"
+    },
+    {
+      "id": "1753163124060",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Blacklisted",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.060Z"
+    },
+    {
+      "id": "1753163124060",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: 100th MEMBER!!",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.060Z"
+    },
+    {
+      "id": "1753163124060",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: VIP",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.060Z"
+    },
+    {
+      "id": "1753163124060",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MVP",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.060Z"
+    },
+    {
+      "id": "1753163124060",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: OG",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.060Z"
+    },
+    {
+      "id": "1753163124061",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT2 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.061Z"
+    },
+    {
+      "id": "1753163124061",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT2 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.061Z"
+    },
+    {
+      "id": "1753163124061",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT2 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.061Z"
+    },
+    {
+      "id": "1753163124062",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT1 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.062Z"
+    },
+    {
+      "id": "1753163124062",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT1 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.062Z"
+    },
+    {
+      "id": "1753163124062",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT1 Axe",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.062Z"
+    },
+    {
+      "id": "1753163124062",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT2 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.062Z"
+    },
+    {
+      "id": "1753163124062",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT2 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.062Z"
+    },
+    {
+      "id": "1753163124063",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT2 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.063Z"
+    },
+    {
+      "id": "1753163124063",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: LT1 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.063Z"
+    },
+    {
+      "id": "1753163124063",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: MT1 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.063Z"
+    },
+    {
+      "id": "1753163124063",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: HT1 Sword",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.063Z"
+    },
+    {
+      "id": "1753163124063",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Testers",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.063Z"
+    },
+    {
+      "id": "1753163124064",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: High Tier Tester",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.064Z"
+    },
+    {
+      "id": "1753163124064",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Event Winner",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.064Z"
+    },
+    {
+      "id": "1753163124065",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Server Booster",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.065Z"
+    },
+    {
+      "id": "1753163124065",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Media",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.065Z"
+    },
+    {
+      "id": "1753163124065",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Famous",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.065Z"
+    },
+    {
+      "id": "1753163124065",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Builder",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.065Z"
+    },
+    {
+      "id": "1753163124066",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: luzis",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.066Z"
+    },
+    {
+      "id": "1753163124066",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Trial Helper",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.066Z"
+    },
+    {
+      "id": "1753163124066",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Helper",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.066Z"
+    },
+    {
+      "id": "1753163124066",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Moderator",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.066Z"
+    },
+    {
+      "id": "1753163124067",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Summer Queen",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.067Z"
+    },
+    {
+      "id": "1753163124067",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Admin",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.067Z"
+    },
+    {
+      "id": "1753163124067",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Manager",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.067Z"
+    },
+    {
+      "id": "1753163124067",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Head Manager",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.067Z"
+    },
+    {
+      "id": "1753163124067",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Head of Staff",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.067Z"
+    },
+    {
+      "id": "1753163124067",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: CEO",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.067Z"
+    },
+    {
+      "id": "1753163124072",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Founder",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.072Z"
+    },
+    {
+      "id": "1753163124072",
+      "action": "roleUpdate",
+      "title": "Role Updated",
+      "description": "Role: Booster Bot",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:45:24.072Z"
+    },
+    {
+      "id": "1753188414701",
+      "action": "channelDelete",
+      "title": "Channel Deleted",
+      "description": "Channel: #tier-testing-crazyboy6438",
+      "executor": "System",
+      "timestamp": "2025-07-22T12:46:54.701Z"
+    },
+    {
+      "id": "1753191033512",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: EModBot#1761, Role: Bot",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:30:33.512Z"
+    },
+    {
+      "id": "1753191243759",
+      "action": "rolePerms",
+      "title": "Role Permissions Changed",
+      "description": "Role: Bot\nOld Perms: `CreateInstantInvite, KickMembers, BanMembers, ManageChannels, AddReactions, ViewAuditLog, ViewChannel, SendMessages, ReadMessageHistory, MuteMembers, DeafenMembers, MoveMembers, ChangeNickname, ManageNicknames, ManageRoles, ModerateMembers`\nNew Perms: `CreateInstantInvite, KickMembers, BanMembers, Administrator, ManageChannels, AddReactions, ViewAuditLog, ViewChannel, SendMessages, ReadMessageHistory, MuteMembers, DeafenMembers, MoveMembers, ChangeNickname, ManageNicknames, ManageRoles, ModerateMembers`",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.759Z"
+    },
+    {
+      "id": "1753191243763",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ꜱᴛᴀꜰꜰ ᴏɴʟʏ🎤",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.763Z"
+    },
+    {
+      "id": "1753191243765",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʏᴏᴜᴛᴜʙᴇ🔴",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.765Z"
+    },
+    {
+      "id": "1753191243767",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ꜱᴛᴀꜰꜰʀᴏᴏᴍ🔰",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.767Z"
+    },
+    {
+      "id": "1753191243769",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴘᴀᴄᴋꜱ-ꜱᴇᴛᴛɪɴɢꜱ🛠️",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.769Z"
+    },
+    {
+      "id": "1753191243771",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ꜱᴡᴏʀᴅ-ᴛɪᴇʀʟɪꜱᴛ⚔️",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.771Z"
+    },
+    {
+      "id": "1753191243772",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴛᴇꜱᴛᴇʀꜱ🔎",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.772Z"
+    },
+    {
+      "id": "1753191243774",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #og-chat",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.774Z"
+    },
+    {
+      "id": "1753191243776",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #tier-testing-luffy_369_",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.776Z"
+    },
+    {
+      "id": "1753191243778",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #moderator-only",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:34:03.778Z"
+    },
+    {
+      "id": "1753191301339",
+      "action": "channelCreate",
+      "title": "Channel Created",
+      "description": "Channel: #tier-testing-yassinegamerxr",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:35:01.339Z"
+    },
+    {
+      "id": "1753192605743",
+      "action": "channelDelete",
+      "title": "Channel Deleted",
+      "description": "Channel: #tier-testing-yassinegamerxr",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:56:45.743Z"
+    },
+    {
+      "id": "1753194243109",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: collindudel., Role: Unverified",
+      "executor": "System",
+      "timestamp": "2025-07-22T14:24:03.109Z"
+    },
+    {
+      "id": "1753194370366",
+      "action": "rolePerms",
+      "title": "Role Permissions Changed",
+      "description": "Role: EModBot\nOld Perms: `CreateInstantInvite, KickMembers, BanMembers, ManageChannels, ManageGuild, AddReactions, ViewAuditLog, PrioritySpeaker, Stream, ViewChannel, SendMessages, SendTTSMessages, ManageMessages, EmbedLinks, AttachFiles, ReadMessageHistory, MentionEveryone, UseExternalEmojis, Connect, Speak, MuteMembers, DeafenMembers, MoveMembers, UseVAD, ChangeNickname, ManageNicknames, ManageRoles, ManageWebhooks, ManageEmojisAndStickers, ManageGuildExpressions, UseApplicationCommands, RequestToSpeak, ManageEvents, ManageThreads, CreatePublicThreads, CreatePrivateThreads, UseExternalStickers, SendMessagesInThreads, UseEmbeddedActivities, ModerateMembers, UseSoundboard, CreateGuildExpressions, CreateEvents, UseExternalSounds, SendPolls, UseExternalApps`\nNew Perms: `CreateInstantInvite, KickMembers, BanMembers, Administrator, ManageChannels, ManageGuild, AddReactions, ViewAuditLog, PrioritySpeaker, Stream, ViewChannel, SendMessages, SendTTSMessages, ManageMessages, EmbedLinks, AttachFiles, ReadMessageHistory, MentionEveryone, UseExternalEmojis, Connect, Speak, MuteMembers, DeafenMembers, MoveMembers, UseVAD, ChangeNickname, ManageNicknames, ManageRoles, ManageWebhooks, ManageEmojisAndStickers, ManageGuildExpressions, UseApplicationCommands, RequestToSpeak, ManageEvents, ManageThreads, CreatePublicThreads, CreatePrivateThreads, UseExternalStickers, SendMessagesInThreads, UseEmbeddedActivities, ModerateMembers, UseSoundboard, CreateGuildExpressions, CreateEvents, UseExternalSounds, SendPolls, UseExternalApps`",
+      "executor": "System",
+      "timestamp": "2025-07-22T14:26:10.366Z"
+    },
+    {
+      "id": "1753194382712",
+      "action": "rolePerms",
+      "title": "Role Permissions Changed",
+      "description": "Role: EModBot\nOld Perms: `CreateInstantInvite, KickMembers, BanMembers, Administrator, ManageChannels, ManageGuild, AddReactions, ViewAuditLog, PrioritySpeaker, Stream, ViewChannel, SendMessages, SendTTSMessages, ManageMessages, EmbedLinks, AttachFiles, ReadMessageHistory, MentionEveryone, UseExternalEmojis, Connect, Speak, MuteMembers, DeafenMembers, MoveMembers, UseVAD, ChangeNickname, ManageNicknames, ManageRoles, ManageWebhooks, ManageEmojisAndStickers, ManageGuildExpressions, UseApplicationCommands, RequestToSpeak, ManageEvents, ManageThreads, CreatePublicThreads, CreatePrivateThreads, UseExternalStickers, SendMessagesInThreads, UseEmbeddedActivities, ModerateMembers, UseSoundboard, CreateGuildExpressions, CreateEvents, UseExternalSounds, SendPolls, UseExternalApps`\nNew Perms: `CreateInstantInvite, KickMembers, BanMembers, Administrator, ManageChannels, ManageGuild, AddReactions, ViewAuditLog, PrioritySpeaker, Stream, ViewChannel, SendMessages, SendTTSMessages, ManageMessages, EmbedLinks, AttachFiles, ReadMessageHistory, MentionEveryone, UseExternalEmojis, Connect, Speak, MuteMembers, DeafenMembers, MoveMembers, UseVAD, ChangeNickname, ManageNicknames, ManageRoles, ManageWebhooks, ManageEmojisAndStickers, ManageGuildExpressions, UseApplicationCommands, RequestToSpeak, ManageEvents, ManageThreads, CreatePublicThreads, CreatePrivateThreads, UseExternalStickers, SendMessagesInThreads, UseEmbeddedActivities, ModerateMembers, UseSoundboard, CreateGuildExpressions, CreateEvents, UseExternalSounds, SendPolls, UseExternalApps`",
+      "executor": "System",
+      "timestamp": "2025-07-22T14:26:22.712Z"
+    },
+    {
+      "id": "1753195778304",
+      "action": "roleCreate",
+      "title": "Role Created",
+      "description": "Role: new role",
+      "executor": "System",
+      "timestamp": "2025-07-22T14:49:38.304Z"
+    },
+    {
+      "id": "1753195814693",
+      "action": "roleName",
+      "title": "Role Name Changed",
+      "description": "From \"new role\" to \"Hot Cheetos N Small Lata\"",
+      "executor": "System",
+      "timestamp": "2025-07-22T14:50:14.693Z"
+    },
+    {
+      "id": "1753195832075",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: galaxyofficial12, Role: Hot Cheetos N Small Lata",
+      "executor": "System",
+      "timestamp": "2025-07-22T14:50:32.075Z"
+    },
+    {
+      "id": "1753195957966",
+      "action": "roleName",
+      "title": "Role Name Changed",
+      "description": "From \"Hot Cheetos N Small Lata\" to \"Hot Cheetos N Small Cappuccino\"",
+      "executor": "System",
+      "timestamp": "2025-07-22T14:52:37.966Z"
+    },
+    {
+      "id": "1753270800424",
+      "action": "roleRemove",
+      "title": "Role Removed",
+      "description": "User: ifcwe, Role: Blacklisted",
+      "executor": "System",
+      "timestamp": "2025-07-23T11:40:00.424Z"
+    },
+    {
+      "id": "1753354770771",
+      "action": "channelCreate",
+      "title": "Channel Created",
+      "description": "Channel: #spam",
+      "executor": "System",
+      "timestamp": "2025-07-24T10:59:30.771Z"
+    },
+    {
+      "id": "1753354783462",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #spam",
+      "executor": "System",
+      "timestamp": "2025-07-24T10:59:43.462Z"
+    },
+    {
+      "id": "1753354784304",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #spam",
+      "executor": "System",
+      "timestamp": "2025-07-24T10:59:44.304Z"
+    },
+    {
+      "id": "1753357623214",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #Private Voice 2",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:03.214Z"
+    },
+    {
+      "id": "1753357635349",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #spam",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.349Z"
+    },
+    {
+      "id": "1753357635376",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴠᴇʀɪꜰɪᴄᴀᴛɪᴏn✅",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.376Z"
+    },
+    {
+      "id": "1753357635414",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ꜱᴇʀᴠᴇʀ-ɪɴꜰᴏ🌐",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.414Z"
+    },
+    {
+      "id": "1753357635420",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #rules",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.420Z"
+    },
+    {
+      "id": "1753357635437",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #announcements📢",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.437Z"
+    },
+    {
+      "id": "1753357635443",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ɴᴇᴡꜱ📰",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.443Z"
+    },
+    {
+      "id": "1753357635528",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴀᴅᴠᴇʀꜱɪᴍᴇɴᴛ📺",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.528Z"
+    },
+    {
+      "id": "1753357635535",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴡᴇʟᴄᴏᴍᴇ👋",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.535Z"
+    },
+    {
+      "id": "1753357635548",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ɢᴏᴏᴅʙʏᴇ😢",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.548Z"
+    },
+    {
+      "id": "1753357635562",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ɪɴᴠɪᴛᴇꜱ🤝",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.562Z"
+    },
+    {
+      "id": "1753357635571",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #staff-rules📖",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.571Z"
+    },
+    {
+      "id": "1753357635588",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʏᴏᴜᴛᴜʙᴇ🔴",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.588Z"
+    },
+    {
+      "id": "1753357635595",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #cᴏᴍᴍᴀɴᴅꜱ🤖",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.595Z"
+    },
+    {
+      "id": "1753357635607",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴀʟʟ-ʙᴏᴛꜱ🤖",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.607Z"
+    },
+    {
+      "id": "1753357635642",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #demotions🥀",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.642Z"
+    },
+    {
+      "id": "1753357635727",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #giveaways🎉",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.727Z"
+    },
+    {
+      "id": "1753357635761",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #booster-perks✨🚀",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.761Z"
+    },
+    {
+      "id": "1753357635767",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #boosters💜🎖️",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.767Z"
+    },
+    {
+      "id": "1753357635799",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ɢᴇɴᴇʀᴀʟ💬",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.799Z"
+    },
+    {
+      "id": "1753357635866",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ꜱᴛᴀꜰꜰʀᴏᴏᴍ🔰",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.866Z"
+    },
+    {
+      "id": "1753357635878",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #og-chat",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.878Z"
+    },
+    {
+      "id": "1753357635928",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴛᴇꜱᴛᴇʀꜱ🔎",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.928Z"
+    },
+    {
+      "id": "1753357635935",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #guilds🏛️",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.935Z"
+    },
+    {
+      "id": "1753357635941",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴍᴇᴍᴇꜱ🎭",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.941Z"
+    },
+    {
+      "id": "1753357635962",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴘᴏʟʟꜱ📊",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.962Z"
+    },
+    {
+      "id": "1753357635969",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴛᴏᴜʀɴᴀᴍᴇɴᴛ🏆",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.969Z"
+    },
+    {
+      "id": "1753357635983",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #join-a-clan🏰",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:15.983Z"
+    },
+    {
+      "id": "1753357636010",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴘᴀᴄᴋꜱ-ꜱᴇᴛᴛɪɴɢꜱ🛠️",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.010Z"
+    },
+    {
+      "id": "1753357636016",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #support-ticket📩",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.016Z"
+    },
+    {
+      "id": "1753357636043",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #definitions💡",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.043Z"
+    },
+    {
+      "id": "1753357636049",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #tier-testing-luffy_369_",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.049Z"
+    },
+    {
+      "id": "1753357636059",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #request-support-yassinegamerxr",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.059Z"
+    },
+    {
+      "id": "1753357636068",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #tier-testing-crazyboy6438",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.068Z"
+    },
+    {
+      "id": "1753357636078",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʀᴇꜱᴜʟᴛꜱ🚀",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.078Z"
+    },
+    {
+      "id": "1753357636088",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʜɪɢʜ-ʀᴇꜱᴜʟᴛꜱ📣",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.088Z"
+    },
+    {
+      "id": "1753357636112",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴘᴜɴɪꜱʜᴍᴇɴᴛ⛔",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.112Z"
+    },
+    {
+      "id": "1753357636121",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #mc-servers⛏️",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.121Z"
+    },
+    {
+      "id": "1753357636129",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ꜱᴡᴏʀᴅ-ᴛɪᴇʀʟɪꜱᴛ⚔️",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.129Z"
+    },
+    {
+      "id": "1753357636190",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴀxᴇ-ᴛɪᴇʀʟɪꜱᴛ🔨",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.190Z"
+    },
+    {
+      "id": "1753357636223",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʜɪᴛʟɪꜱᴛ-ᴘʟᴀʏᴇʀꜱ🕵🏻",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:47:16.223Z"
+    },
+    {
+      "id": "1753357726058",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʜɪɢʜ-ʀᴇꜱᴜʟᴛꜱ📣",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:48:46.058Z"
+    },
+    {
+      "id": "1753357726073",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴘᴜɴɪꜱʜᴍᴇɴᴛ⛔",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:48:46.073Z"
+    },
+    {
+      "id": "1753357726085",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʀᴇꜱᴜʟᴛꜱ🚀",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:48:46.085Z"
+    },
+    {
+      "id": "1753357728533",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ʀᴇꜱᴜʟᴛꜱ🚀",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:48:48.533Z"
+    },
+    {
+      "id": "1753357728549",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #ᴘᴜɴɪꜱʜᴍᴇɴᴛ⛔",
+      "executor": "System",
+      "timestamp": "2025-07-24T11:48:48.549Z"
+    },
+    {
+      "id": "1753366028330",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: ifcwe, Role: Member",
+      "executor": "System",
+      "timestamp": "2025-07-24T14:07:08.330Z"
+    },
+    {
+      "id": "1753366248087",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: ahn_su_ho_, Role: Staff",
+      "executor": "System",
+      "timestamp": "2025-07-24T14:10:48.087Z"
+    },
+    {
+      "id": "1753366349731",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: ifcwe, Role: Legend",
+      "executor": "System",
+      "timestamp": "2025-07-24T14:12:29.731Z"
+    },
+    {
+      "id": "1753366409273",
+      "action": "roleName",
+      "title": "Role Name Changed",
+      "description": "From \"CEO\" to \"King of the Villagers\"",
+      "executor": "System",
+      "timestamp": "2025-07-24T14:13:29.273Z"
+    },
+    {
+      "id": "1753366462565",
+      "action": "channelDelete",
+      "title": "Channel Deleted",
+      "description": "Channel: #spam",
+      "executor": "System",
+      "timestamp": "2025-07-24T14:14:22.565Z"
+    },
+    {
+      "id": "1753374978641",
+      "action": "channelCreate",
+      "title": "Channel Created",
+      "description": "Channel: #test",
+      "executor": "System",
+      "timestamp": "2025-07-24T16:36:18.641Z"
+    },
+    {
+      "id": "1753433062950",
+      "action": "channelCreate",
+      "title": "Channel Created",
+      "description": "Channel: #spam",
+      "executor": "System",
+      "timestamp": "2025-07-25T08:44:22.950Z"
+    }
+  ],
+  "1397093515430989835": [
+    {
+      "id": "1753163765746",
+      "action": "roleCreate",
+      "title": "Role Created",
+      "description": "Role: Muted",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:56:05.746Z"
+    },
+    {
+      "id": "1753163765998",
+      "action": "channelUpdate",
+      "title": "Channel Updated",
+      "description": "Channel: Voice Channels",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:56:05.998Z"
+    },
+    {
+      "id": "1753163765999",
+      "action": "channelUpdate",
+      "title": "Channel Updated",
+      "description": "Channel: General",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:56:05.999Z"
+    },
+    {
+      "id": "1753163766003",
+      "action": "channelUpdate",
+      "title": "Channel Updated",
+      "description": "Channel: General",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:56:06.003Z"
+    },
+    {
+      "id": "1753163766004",
+      "action": "channelUpdate",
+      "title": "Channel Updated",
+      "description": "Channel: general",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:56:06.004Z"
+    },
+    {
+      "id": "1753163766020",
+      "action": "channelUpdate",
+      "title": "Channel Updated",
+      "description": "Channel: Text Channels",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:56:06.020Z"
+    },
+    {
+      "id": "1753163766021",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: simple.dude, Role: Muted",
+      "executor": "System",
+      "timestamp": "2025-07-22T05:56:06.021Z"
+    },
+    {
+      "id": "1753175433279",
+      "action": "roleCreate",
+      "title": "Role Created",
+      "description": "Role: new role",
+      "executor": "System",
+      "timestamp": "2025-07-22T09:10:33.279Z"
+    },
+    {
+      "id": "1753175440534",
+      "action": "rolePerms",
+      "title": "Role Permissions Changed",
+      "description": "Role: bot\nOld Perms: ``\nNew Perms: `Administrator`",
+      "executor": "System",
+      "timestamp": "2025-07-22T09:10:40.534Z"
+    },
+    {
+      "id": "1753175440536",
+      "action": "roleName",
+      "title": "Role Name Changed",
+      "description": "From \"new role\" to \"bot\"",
+      "executor": "System",
+      "timestamp": "2025-07-22T09:10:40.536Z"
+    },
+    {
+      "id": "1753175451131",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: bleeder693, Role: bot",
+      "executor": "System",
+      "timestamp": "2025-07-22T09:10:51.131Z"
+    }
+  ],
+  "1344607796762771518": [
+    {
+      "id": "1753167076852",
+      "action": "roleRemove",
+      "title": "Role Removed",
+      "description": "User: EModBot#1761, Role: EModBot",
+      "executor": "System",
+      "timestamp": "2025-07-22T06:51:16.852Z"
+    },
+    {
+      "id": "1753167076873",
+      "action": "roleDelete",
+      "title": "Role Deleted",
+      "description": "Role: EModBot",
+      "executor": "System",
+      "timestamp": "2025-07-22T06:51:16.873Z"
+    },
+    {
+      "id": "1753169316616",
+      "action": "channelDelete",
+      "title": "Channel Deleted",
+      "description": "Channel: #🎁┃giveaways",
+      "executor": "System",
+      "timestamp": "2025-07-22T07:28:36.616Z"
+    },
+    {
+      "id": "1753173368146",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #💬┃general",
+      "executor": "System",
+      "timestamp": "2025-07-22T08:36:08.146Z"
+    },
+    {
+      "id": "1753360237560",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #🔔┃announcments",
+      "executor": "System",
+      "timestamp": "2025-07-24T12:30:37.560Z"
+    }
+  ],
+  "1369672358469832785": [
+    {
+      "id": "1753169801676",
+      "action": "channelDelete",
+      "title": "Channel Deleted",
+      "description": "Channel: #General",
+      "executor": "System",
+      "timestamp": "2025-07-22T07:36:41.676Z"
+    },
+    {
+      "id": "1753190764067",
+      "action": "roleRemove",
+      "title": "Role Removed",
+      "description": "User: Carl-bot#1536, Role: Muted",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:26:04.067Z"
+    },
+    {
+      "id": "1753190824815",
+      "action": "roleAdd",
+      "title": "Role Added",
+      "description": "User: Carl-bot#1536, Role: Muted",
+      "executor": "System",
+      "timestamp": "2025-07-22T13:27:04.815Z"
+    },
+    {
+      "id": "1753347565969",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #general",
+      "executor": "System",
+      "timestamp": "2025-07-24T08:59:25.969Z"
+    }
+  ],
+  "1305273023959400568": [
+    {
+      "id": "1753354686253",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #s",
+      "executor": "System",
+      "timestamp": "2025-07-24T10:58:06.253Z"
+    }
+  ],
+  "1328038355358978119": [
+    {
+      "id": "1753371030258",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #moderator-only",
+      "executor": "System",
+      "timestamp": "2025-07-24T15:30:30.258Z"
+    },
+    {
+      "id": "1753460414284",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #general",
+      "executor": "System",
+      "timestamp": "2025-07-25T16:20:14.284Z"
+    },
+    {
+      "id": "1753460414462",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #general",
+      "executor": "System",
+      "timestamp": "2025-07-25T16:20:14.462Z"
+    },
+    {
+      "id": "1753460421893",
+      "action": "channelPerms",
+      "title": "Channel Permissions Updated",
+      "description": "Channel: #general",
+      "executor": "System",
+      "timestamp": "2025-07-25T16:20:21.893Z"
+    }
+  ]
+}

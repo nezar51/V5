@@ -1,0 +1,159 @@
+// dashboard/index.js
+const express = require('express');
+const session = require('express-session');
+const passport = require('passport');
+const DiscordStrategy = require('passport-discord').Strategy;
+const path = require('path');
+const fs = require('fs').promises;
+
+const app = express();
+
+// ✅ Port: Use Replit's dynamic port
+const PORT = process.env.PORT || 3000;
+
+// 👤 Your Discord ID (only you can log in)
+const OWNER_ID = '1110477615715864577';
+
+// 🔐 DO NOT hardcode CLIENT_ID and CLIENT_SECRET
+// Use Replit Secrets instead: https://replit.com/account/secrets
+const CLIENT_ID = process.env.CLIENT_ID;
+const CLIENT_SECRET = process.env.CLIENT_SECRET;
+
+// 🌐 Auto-generate your Replit web URL
+const REPLIT_URL = `https://${process.env.REPL_SLUG}.${process.env.REPL_OWNER}.repl.co`;
+
+// ❌ Prevent crash if secrets are missing
+if (!CLIENT_ID || !CLIENT_SECRET) {
+    console.error('❌ Missing CLIENT_ID or CLIENT_SECRET in secrets.');
+    console.error('Go to Replit > Secrets and add: CLIENT_ID, CLIENT_SECRET');
+}
+
+// 🛡️ Passport.js Setup (Discord Login)
+passport.use(new DiscordStrategy({
+    clientID: CLIENT_ID,
+    clientSecret: CLIENT_SECRET,
+    callbackURL: `${REPLIT_URL}/auth/discord/callback`,
+    scope: ['identify']
+}, (accessToken, refreshToken, profile, done) => {
+    if (profile.id !== OWNER_ID) {
+        console.log(`🚫 Unauthorized login attempt: ${profile.id}`);
+        return done(new Error('You are not authorized to access this dashboard.'), null);
+    }
+    console.log(`✅ Owner logged in: ${profile.username}#${profile.discriminator}`);
+    return done(null, profile);
+}));
+
+passport.serializeUser((user, done) => done(null, user));
+passport.deserializeUser((obj, done) => done(null, obj));
+
+// 🧰 Middleware
+app.use(session({
+    secret: process.env.SESSION_SECRET || 'super-ultra-secret-change-this',
+    resave: false,
+    saveUninitialized: false,
+    cookie: { maxAge: 600000 } // 10 min
+}));
+
+app.use(passport.initialize());
+app.use(passport.session());
+
+// 🖼️ Serve static files (CSS, images)
+app.use(express.static('dashboard/public'));
+
+// 📄 EJS Template Engine
+app.set('view engine', 'ejs');
+app.set('views', path.join(__dirname, 'views'));
+
+// 🔐 Auth Middleware
+function ensureAuthenticated(req, res, next) {
+    if (req.isAuthenticated()) return next();
+    res.redirect('/login');
+}
+
+// 🛣️ Routes
+app.get('/', ensureAuthenticated, (req, res) => {
+    res.render('index', { user: req.user });
+});
+
+app.get('/login', (req, res) => {
+    res.render('login');
+});
+
+app.get('/auth/discord', passport.authenticate('discord'));
+
+app.get('/auth/discord/callback',
+    passport.authenticate('discord', { failureRedirect: '/login' }),
+    (req, res) => {
+        res.redirect('/');
+    });
+
+app.get('/logout', (req, res) => {
+    req.logout(() => {
+        res.redirect('/login');
+    });
+});
+
+// 📊 API: Bot Status
+app.get('/api/status', (req, res) => {
+    const client = req.app.get('botClient');
+    const uptime = Math.floor(process.uptime());
+    const days = Math.floor(uptime / 86400);
+    const hours = Math.floor((uptime % 86400) / 3600);
+    const mins = Math.floor((uptime % 3600) / 60);
+    res.json({
+        uptime: `${days}d ${hours}h ${mins}m`,
+        ping: client?.ws.ping || 'N/A',
+        servers: client?.guilds.cache.size || 0,
+        memory: (process.memoryUsage().heapUsed / 1024 / 1024).toFixed(2) + ' MB'
+    });
+});
+
+// 🔍 API: User Search
+app.get('/api/user/:id', async (req, res) => {
+    const userId = req.params.id;
+    const client = req.app.get('botClient');
+    if (!client) return res.json({});
+    
+    const guild = client.guilds.cache.first();
+    if (!guild) return res.json({});
+
+    try {
+        const data = await fs.readFile('../bot_data/messages.json', 'utf8');
+        const messages = JSON.parse(data);
+        const userData = messages[guild.id]?.[userId] || {};
+        res.json(userData);
+    } catch (err) {
+        console.error('Error reading messages.json:', err);
+        res.json({});
+    }
+});
+
+// 📜 API: Mod Logs
+app.get('/api/modlogs/:id', async (req, res) => {
+    const userId = req.params.id;
+    const client = req.app.get('botClient');
+    if (!client) return res.json([]);
+    
+    const guild = client.guilds.cache.first();
+    if (!guild) return res.json([]);
+
+    try {
+        const data = await fs.readFile('../bot_data/moderation.json', 'utf8');
+        const logs = JSON.parse(data);
+        const userLogs = logs[guild.id]?.[userId] || [];
+        res.json(userLogs);
+    } catch (err) {
+        console.error('Error reading moderation.json:', err);
+        res.json([]);
+    }
+});
+
+// 🚀 Start Server
+app.listen(PORT, () => {
+    console.log(`🌐 Dashboard running on port ${PORT}`);
+    console.log(`🔗 Access your dashboard at:`);
+    console.log(`   ${REPLIT_URL}`);
+});
+
+// ✅ Export for bot.js
+module.exports = app;

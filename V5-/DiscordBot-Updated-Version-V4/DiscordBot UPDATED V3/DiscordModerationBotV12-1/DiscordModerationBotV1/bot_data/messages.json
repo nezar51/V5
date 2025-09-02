@@ -1,0 +1,67 @@
+{
+  "1369672358469832785": {
+    "1110477615715864577": {
+      "messages": [
+        {
+          "id": "1395441038415368322",
+          "content": "ADFPKAS",
+          "channel": "general",
+          "channelId": "1369672358469832788",
+          "timestamp": "2025-07-17T16:24:28.845Z",
+          "attachments": []
+        },
+        {
+          "id": "1395441048767041648",
+          "content": "EZ",
+          "channel": "general",
+          "channelId": "1369672358469832788",
+          "timestamp": "2025-07-17T16:24:31.294Z",
+          "attachments": []
+        },
+        {
+          "id": "1395441050385911899",
+          "content": "FUCKER",
+          "channel": "general",
+          "channelId": "1369672358469832788",
+          "timestamp": "2025-07-17T16:24:31.685Z",
+          "attachments": []
+        }
+      ],
+      "mentions": [],
+      "commands": []
+    }
+  },
+  "1344607796762771518": {
+    "1110477615715864577": {
+      "messages": [],
+      "mentions": [],
+      "botCommands": [],
+      "deletedMessages": [
+        {
+          "id": "1402971053831094374",
+          "content": "fghjsg",
+          "channel": "📊┃polls",
+          "deletionTime": "2025-08-07T14:27:39.417Z"
+        },
+        {
+          "id": "1402971050677108766",
+          "content": "fgjhjadf",
+          "channel": "📊┃polls",
+          "deletionTime": "2025-08-07T14:27:48.434Z"
+        },
+        {
+          "id": "1402971048034570393",
+          "content": "dhfhjkda",
+          "channel": "📊┃polls",
+          "deletionTime": "2025-08-07T14:27:48.672Z"
+        },
+        {
+          "id": "1402971045211803658",
+          "content": "fdjkghf",
+          "channel": "📊┃polls",
+          "deletionTime": "2025-08-07T14:27:48.967Z"
+        }
+      ]
+    }
+  }
+}

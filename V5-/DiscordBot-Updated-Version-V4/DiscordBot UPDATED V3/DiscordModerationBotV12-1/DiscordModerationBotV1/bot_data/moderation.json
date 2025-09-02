@@ -1,0 +1,22 @@
+{
+  "1369672358469832785": {
+    "235148962103951360": [
+      {
+        "id": "1752769517359",
+        "action": "mute",
+        "moderator": "1110477615715864577",
+        "reason": "test",
+        "duration": "1 day",
+        "timestamp": "2025-07-17T16:25:17.359Z"
+      },
+      {
+        "id": "1752769726294",
+        "action": "timeout",
+        "moderator": "1110477615715864577",
+        "reason": "No reason provided",
+        "duration": "5m",
+        "timestamp": "2025-07-17T16:28:46.294Z"
+      }
+    ]
+  }
+}
